@@ -32,11 +32,12 @@ st.markdown("""
         margin: 1rem 0;
     }
     .backup-translation-box {
-        background: #fff3cd;
-        padding: 1.5rem;
-        border-radius: 10px;
-        border-left: 4px solid #ffc107;
-        margin: 1rem 0;
+    background: #fff3cd;
+    color: #856404;  /* warna teks kuning gelap */
+    padding: 1.5rem;
+    border-radius: 10px;
+    border-left: 4px solid #ffc107;
+    margin: 1rem 0;
     }
     .metric-box {
         background: #e8f4f8;
@@ -45,11 +46,12 @@ st.markdown("""
         text-align: center;
     }
     .warning-box {
-        background: #f8d7da;
-        padding: 1rem;
-        border-radius: 8px;
-        border-left: 4px solid #dc3545;
-        margin: 1rem 0;
+    background: #f8d7da;
+    color: #721c24;  /* warna teks merah gelap, kontras */
+    padding: 1rem;
+    border-radius: 8px;
+    border-left: 4px solid #dc3545;
+    margin: 1rem 0;
     }
 </style>
 """, unsafe_allow_html=True)
